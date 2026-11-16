@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-09",
-  "source_rev": "8a52abe",
-  "derived_from": "data/scan-2026-11-09.json@8a52abe",
+  "as_of": "2026-11-16",
+  "source_rev": "3a45a37",
+  "derived_from": "data/scan-2026-11-16.json@3a45a37",
   "rows": [
     {
       "id": "rc-freedom-flex-2026-q4",
@@ -282,27 +282,6 @@
       "credit_cycle": null
     },
     {
-      "id": "io-amex-hyatt-100-2026-11",
-      "kind": "issuer_offer",
-      "currency_id": "amx",
-      "partner_pid": "hyatt",
-      "applies_to_card_names": null,
-      "applies_to_pids": null,
-      "pill_label": "THRU NOV 15",
-      "title": "Amex Offer: select Hyatt properties — $100 back on $500+",
-      "description": "Widely reported — targeted, check your account. Pay at the hotel (no prepaid rates); select Hyatt Regency, Grand Hyatt, Centric, Destination properties in US/Mexico/Central America/Caribbean.",
-      "bonus_pct": null,
-      "effective_cpp": null,
-      "verdict": "Add it now even without a trip planned — it sits on the card until November.",
-      "start_date": "2026-07-15",
-      "end_date": "2026-11-15",
-      "end_label": "Ends Nov 15",
-      "source_label": "LoyaltyLobby + Frequent Miler (widely reported — targeted)",
-      "action_url": "https://www.americanexpress.com/en-us/benefits/offers/",
-      "action_label": "Check your offers",
-      "credit_cycle": null
-    },
-    {
       "id": "io-amex-hilton-lux-250-2026-11",
       "kind": "issuer_offer",
       "currency_id": "amx",
@@ -319,27 +298,6 @@
       "end_date": "2026-11-30",
       "end_label": "Ends Nov 30",
       "source_label": "Frequent Miler + Doctor of Credit (widely reported — targeted)",
-      "action_url": "https://www.americanexpress.com/en-us/benefits/offers/",
-      "action_label": "Check your offers",
-      "credit_cycle": null
-    },
-    {
-      "id": "io-amex-slh-100-2026-11",
-      "kind": "issuer_offer",
-      "currency_id": "amx",
-      "partner_pid": null,
-      "applies_to_card_names": null,
-      "applies_to_pids": null,
-      "pill_label": "$100 ON $300",
-      "title": "Amex Offer: Small Luxury Hotels — $100 back on $300+",
-      "description": "Widely reported (Sep 1) — targeted, check your account. Spend $300+ on room rate and room charges at participating Small Luxury Hotels of the World properties and get $100 back, through Nov 15. THE CATCH: book direct at slh.com and PAY AT THE HOTEL at check-out — prepaid reservations (online or phone) are excluded, as are gift cards and amenities.",
-      "bonus_pct": null,
-      "effective_cpp": null,
-      "verdict": "33% back on a luxury independent stay you'd book anyway is one of the richer hotel Amex Offers running — but the pay-at-hotel requirement is easy to trip on; choose a non-prepaid rate or the credit never triggers.",
-      "start_date": "2026-09-01",
-      "end_date": "2026-11-15",
-      "end_label": "Ends Sun Nov 15",
-      "source_label": "Doctor of Credit + Frequent Miler + Upgraded Points (widely reported — targeted)",
       "action_url": "https://www.americanexpress.com/en-us/benefits/offers/",
       "action_label": "Check your offers",
       "credit_cycle": null
@@ -707,30 +665,24 @@
         "Chase World of Hyatt"
       ],
       "applies_to_pids": null,
-      "pill_label": "UP TO 60K",
-      "title": "World of Hyatt Card: up to 60,000 points (30K guaranteed)",
-      "description": "Current public offer: guaranteed 30,000 points after $3,000 spend in the first 3 months, plus up to 30,000 more via 2 bonus points per $1 (doubled points on top of base earn) on up to $15,000 spent in the first 6 months — the full 60K costs $15,000 of total spend. Annual fee $95, not waived. The guaranteed tranche fell from 45K to 30K on Aug 20. Targeted offers may run higher — check before applying.",
+      "pill_label": "4 FREE NIGHTS",
+      "title": "World of Hyatt Card: 4 Free Nights at Category 1–4 hotels",
+      "description": "Guaranteed 4 Free Night Awards, each good at any Category 1–4 Hyatt hotel (delivered as certificates, not points; a Category 4 night is 15,000 points at standard pricing, so up to about 60K points of value), after $5,000 in purchases in the first 3 months. Annual fee $95, not waived. Chase labels it a limited-time offer with no stated deadline. Not available if you have this card or earned its bonus in the past 24 months. Targeted offers may run higher — check before applying.",
       "tranches": [
         {
-          "spend": 3000,
+          "spend": 5000,
           "window_months": 3,
-          "points": 30000,
+          "points": 60000,
           "guaranteed": true
-        },
-        {
-          "spend": 15000,
-          "window_months": 6,
-          "points": 30000,
-          "guaranteed": false
         }
       ],
       "bonus_pct": null,
       "effective_cpp": null,
-      "verdict": "A below-average level — the guaranteed tranche fell from 45K to 30K on Aug 20. Don't chase this one; Hyatt card offers cycle, and 60–75K windows recur.",
-      "start_date": "2026-08-21",
+      "verdict": "Better than the 30K-guaranteed level it replaced, if you will use four nights at Category 1–4 hotels; the certificates cannot be used at higher-category properties.",
+      "start_date": "2026-11-16",
       "end_date": null,
       "end_label": "No public deadline",
-      "source_label": "Chase (product page)",
+      "source_label": "Chase (product page) + Daily Points",
       "action_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
       "action_label": "See the offer",
       "credit_cycle": null
@@ -744,24 +696,24 @@
         "Chase Southwest Priority"
       ],
       "applies_to_pids": null,
-      "pill_label": "60K OFFER",
-      "title": "Southwest Priority: 60,000 points (Plus 50K / Premier 55K)",
-      "description": "Guaranteed 60,000 points after $2,000 in purchases in the first 3 months on the Priority ($229 AF). Sibling consumer tiers: Plus 50K/$1,000 ($99 AF), Premier 55K/$1,500 ($149 AF). Fees not waived; no public deadline; no Companion Pass promo currently attached to the consumer cards. Targeted offers may run higher — check before applying.",
+      "pill_label": "90K OFFER",
+      "title": "Southwest Priority: 90,000 points (Plus 80K / Premier 85K)",
+      "description": "Guaranteed 90,000 points after $3,000 in purchases in the first 3 months on the Priority ($229 AF). Sibling consumer tiers: Plus 80K/$1,000 ($99 AF), Premier 85K/$2,000 ($149 AF). Chase labels all three a limited-time offer; the Priority offer is reported to end Dec 2, 2026. Fees not waived. Targeted offers may run higher — check before applying.",
       "tranches": [
         {
-          "spend": 2000,
+          "spend": 3000,
           "window_months": 3,
-          "points": 60000,
+          "points": 90000,
           "guaranteed": true
         }
       ],
       "bonus_pct": null,
       "effective_cpp": null,
-      "verdict": "Standard levels across all three consumer tiers — the play is timing a Southwest card for a Companion Pass year.",
-      "start_date": "2026-08-10",
-      "end_date": null,
-      "end_label": "No public deadline",
-      "source_label": "Chase (Southwest hub)",
+      "verdict": "A strong window — 90K is half again the 60K everyday Priority level, so if a Southwest card is in your plans, this is the time.",
+      "start_date": "2026-11-16",
+      "end_date": "2026-12-02",
+      "end_label": "Ends Wed Dec 2",
+      "source_label": "Chase (Southwest hub) + The Points Party + Eye of the Flyer",
       "action_url": "https://creditcards.chase.com/travel-credit-cards/southwest",
       "action_label": "See the offer",
       "credit_cycle": null
@@ -775,14 +727,14 @@
         "Chase United Explorer"
       ],
       "applies_to_pids": null,
-      "pill_label": "UP TO 60K",
-      "title": "United Explorer: up to 60,000 miles (50K guaranteed)",
-      "description": "Guaranteed 50,000 miles after $3,000 in purchases in the first 3 months, plus 10,000 more for adding an authorized user in the first 3 months. Annual fee $0 intro first year, then $150. 24-month rule applies. No public deadline. Targeted offers may run higher — check before applying.",
+      "pill_label": "UP TO 80K",
+      "title": "United Explorer: up to 80,000 miles (70K guaranteed)",
+      "description": "Guaranteed 70,000 miles after $3,000 in purchases in the first 3 months, plus 10,000 more for adding an authorized user in the first 3 months. Annual fee $0 intro first year, then $150. 24-month rule applies. No public deadline. Targeted offers may run higher — check before applying.",
       "tranches": [
         {
           "spend": 3000,
           "window_months": 3,
-          "points": 50000,
+          "points": 70000,
           "guaranteed": true
         },
         {
@@ -794,11 +746,11 @@
       ],
       "bonus_pct": null,
       "effective_cpp": null,
-      "verdict": "Everyday level — elevated Explorer promos have hit 70–100K historically, so this isn't a window worth rushing unless you need the miles now.",
-      "start_date": "2026-08-10",
+      "verdict": "An elevated level — 20K above the everyday 50K guaranteed tranche, with the first-year fee waived; a good window if you fly United.",
+      "start_date": "2026-11-16",
       "end_date": null,
       "end_label": "No public deadline",
-      "source_label": "Chase (product page) + Doctor of Credit",
+      "source_label": "Chase (product page)",
       "action_url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
       "action_label": "See the offer",
       "credit_cycle": null
@@ -955,7 +907,7 @@
       ],
       "bonus_pct": null,
       "effective_cpp": null,
-      "verdict": "A real drop from the earlier 70K — the lowest public level we've tracked for this card. The annual Companion Fare remains the long-term value driver regardless of the sign-up number.",
+      "verdict": "A real drop from the earlier 70K — the lowest public level we've seen for this card. The annual Companion Fare remains the long-term value driver regardless of the sign-up number.",
       "start_date": "2026-09-22",
       "end_date": null,
       "end_label": "'Limited-time' — no stated date",
@@ -1154,27 +1106,6 @@
       "action_label": "Transfer miles"
     },
     {
-      "partner_pid": "cathay",
-      "currency_id": "cti",
-      "applies_to_card_names": null,
-      "applies_to_pids": null,
-      "bonus_pct": 10,
-      "effective_cpp": null,
-      "credit_cycle": null,
-      "end_date": "2026-11-14",
-      "end_label": "Ends Sat Nov 14",
-      "id": "tb-citi-cathay-2026-10",
-      "kind": "transfer_bonus",
-      "pill_label": "10% · 1:1.1",
-      "title": "Citi ThankYou → Cathay Pacific Asia Miles: 10% bonus (1:1.1)",
-      "description": "100 ThankYou points become 110 Cathay Pacific Asia Miles (base 1:1 + 10% bonus) from Oct 25 through Nov 14, 2026, 11:59 PM ET.",
-      "verdict": "A small bonus — only worth it if you were already planning an Asia Miles redemption; don't transfer speculatively.",
-      "start_date": "2026-10-25",
-      "source_label": "Frequent Miler + AwardWallet + Your Best Credit Cards",
-      "action_url": "https://www.thankyou.com/",
-      "action_label": "Transfer points"
-    },
-    {
       "partner_pid": "avios",
       "currency_id": "csr",
       "applies_to_card_names": null,
@@ -1196,7 +1127,7 @@
       "action_label": "Transfer points"
     },
     {
-      "partner_pid": null,
+      "partner_pid": "avios",
       "currency_id": "csr",
       "applies_to_card_names": null,
       "applies_to_pids": null,
@@ -1217,7 +1148,7 @@
       "action_label": "Transfer points"
     },
     {
-      "partner_pid": null,
+      "partner_pid": "avios",
       "currency_id": "csr",
       "applies_to_card_names": null,
       "applies_to_pids": null,
@@ -1404,6 +1335,69 @@
       "end_label": "Ends Wed Nov 18",
       "source_label": "Unconfirmed · Upgraded Points",
       "action_url": "https://www.aircanada.com/aeroplan/member/buy-points"
+    },
+    {
+      "partner_pid": "bonvoy",
+      "currency_id": "amx",
+      "applies_to_card_names": null,
+      "applies_to_pids": null,
+      "bonus_pct": 35,
+      "effective_cpp": null,
+      "credit_cycle": null,
+      "end_date": "2026-12-10",
+      "end_label": "Ends Thu Dec 10",
+      "id": "tb-amex-bonvoy-2026-10",
+      "kind": "transfer_bonus",
+      "pill_label": "35% · 1:1.35",
+      "title": "Amex → Marriott Bonvoy (targeted): 35% bonus (1:1.35)",
+      "description": "1,000 Membership Rewards become 1,350 Marriott Bonvoy points (base 1:1 + 35% bonus) through Dec 10, 2026. Amex bonuses can be targeted — it may not show for every account.",
+      "verdict": "A solid bonus for Marriott, but Bonvoy points are worth roughly 0.7–0.9¢, so MR is usually better kept for airline partners — transfer only against a specific stay, since transfers are one-way.",
+      "start_date": "2026-10-20",
+      "source_label": "AwardWallet + Frequent Miler + Your Best Credit Cards",
+      "action_url": "https://www.americanexpress.com/en-us/benefits/rewards/membership-rewards/",
+      "action_label": "Transfer points"
+    },
+    {
+      "partner_pid": "avios",
+      "currency_id": "cap",
+      "applies_to_card_names": null,
+      "applies_to_pids": null,
+      "bonus_pct": 15,
+      "effective_cpp": null,
+      "credit_cycle": null,
+      "end_date": "2026-12-14",
+      "end_label": "Ends Mon Dec 14",
+      "id": "tb-cap1-qatar-2026-11",
+      "kind": "transfer_bonus",
+      "pill_label": "15% · 1:1.15",
+      "title": "Capital One → Qatar Airways Privilege Club (Avios): 15% bonus (1:1.15)",
+      "description": "100 Capital One miles become 115 Qatar Airways Avios (base 1:1 + 15% bonus) from Nov 15 through Dec 14, 2026. The Avios land in a Qatar Privilege Club account; Qatar and British Airways accounts can be linked to move Avios between them.",
+      "verdict": "A modest bonus; worth using only against a specific Avios award you have priced, since transfers are one-way.",
+      "start_date": "2026-11-15",
+      "source_label": "AwardWallet + Frequent Miler + Your Best Credit Cards",
+      "action_url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
+      "action_label": "Transfer miles"
+    },
+    {
+      "kind": "points_sale",
+      "currency_id": "choice",
+      "applies_to_card_names": null,
+      "applies_to_pids": null,
+      "bonus_pct": 40,
+      "credit_cycle": null,
+      "action_label": "Buy points",
+      "id": "ps-choice-40-2026-11",
+      "partner_pid": "choice",
+      "effective_cpp": 0.74,
+      "pill_label": "40% BONUS · 0.74¢",
+      "title": "Choice Privileges points sale: up to 40% bonus (0.74¢/point)",
+      "description": "Choice Privileges is selling points with a bonus that grows with the purchase: 30% on 6,000–9,000 points, 35% on 10,000–13,000 and 40% on 14,000 or more — about 0.74¢ per point at the top tier — from Nov 2 through Nov 26, 2026. The bonus may vary by account; purchases are capped at 180,000 points before the bonus.",
+      "verdict": "A middling Choice sale — buy only to top off a specific award you have priced, and check the sale on Choice's site before buying.",
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-26",
+      "end_label": "Ends Thu Nov 26",
+      "source_label": "Unconfirmed · One Mile at a Time + Upgraded Points",
+      "action_url": "https://www.choicehotels.com/choice-privileges/buy-points"
     }
   ]
 }
