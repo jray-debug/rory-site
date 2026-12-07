@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-07",
-  "source_rev": "21e8dfd",
-  "derived_from": "data/scan-2026-12-07.json@21e8dfd",
+  "source_rev": "f976419",
+  "derived_from": "data/scan-2026-12-07.json@f976419",
   "rows": [
     {
       "id": "rc-freedom-flex-2026-q4",
@@ -1382,6 +1382,27 @@
       "action_label": "Activate",
       "credit_cycle": "quarterly",
       "ack_verb": "activated"
+    },
+    {
+      "id": "ps-hilton-120-2026-12",
+      "kind": "points_sale",
+      "currency_id": "hh",
+      "partner_pid": "hh",
+      "applies_to_card_names": null,
+      "applies_to_pids": null,
+      "bonus_pct": 120,
+      "effective_cpp": 0.45,
+      "credit_cycle": null,
+      "pill_label": "UP TO 120% BONUS · 0.45¢",
+      "title": "Hilton Honors points sale: up to 120% bonus (0.45¢/point) (targeted)",
+      "description": "Hilton Honors is selling points with up to a 120% bonus — about 0.45¢ per point — Dec 2 through Dec 31, 2026, 11:59 PM ET. Reports put the minimum purchase for the bonus at 3,000 or 5,000 points, purchases of 1,000 or 2,000 points earn no bonus, and the bonus shown can differ from member to member. Purchased points do not count toward elite status.",
+      "verdict": "Worth a look only to top off a specific stay: at 0.45¢ a 50,000-point night costs about $225 in purchased points, so price the same night in cash first, and check the bonus on Hilton's site before buying.",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-31",
+      "end_label": "Ends Thu Dec 31",
+      "source_label": "Unconfirmed · One Mile at a Time + Upgraded Points",
+      "action_url": "https://www.hilton.com/en/hilton-honors/points/",
+      "action_label": "Buy points"
     }
   ]
 }
